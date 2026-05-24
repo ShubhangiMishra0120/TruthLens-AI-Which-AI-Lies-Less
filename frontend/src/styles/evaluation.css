@@ -1,0 +1,39 @@
+/* ========================================
+   EVALUATION RUNNER STYLES
+   ======================================== */
+
+/* These styles complement globals.css, pages.css */
+/* All evaluation-related classes are defined in pages.css */
+
+/* Additional evaluation-specific overrides if needed */
+.evaluation-wrapper {
+  /* Inherits from pages.css */
+}
+
+.evaluation-container {
+  /* Inherits from pages.css */
+}
+
+.evaluation-card {
+  /* Inherits from pages.css */
+}
+
+.evaluation-title {
+  /* Inherits from pages.css */
+}
+
+.evaluation-subtitle {
+  /* Inherits from pages.css */
+}
+
+.evaluation-input-row {
+  /* Inherits from pages.css */
+}
+
+.evaluation-input {
+  /* Inherits from pages.css */
+}
+
+.evaluation-loading {
+  /* Inherits from pages.css */
+}

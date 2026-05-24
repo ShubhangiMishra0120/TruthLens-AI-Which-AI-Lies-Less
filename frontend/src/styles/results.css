@@ -1,0 +1,115 @@
+/* ========================================
+   RESULTS PAGE STYLES
+   ======================================== */
+
+/* These styles complement globals.css, pages.css */
+/* All results-related classes are defined in pages.css */
+
+/* Additional results-specific overrides if needed */
+.results-wrapper {
+  /* Inherits from pages.css */
+}
+
+.results-container {
+  /* Inherits from pages.css */
+}
+
+.results-back-button {
+  /* Inherits from pages.css */
+}
+
+.results-header {
+  /* Inherits from pages.css */
+}
+
+.results-header-content {
+  /* Inherits from pages.css */
+}
+
+.results-risk-badge {
+  /* Inherits from pages.css */
+}
+
+.results-question-card {
+  /* Inherits from pages.css */
+}
+
+.results-section-label {
+  /* Inherits from pages.css */
+}
+
+.results-question-text {
+  /* Inherits from pages.css */
+}
+
+.results-summary-grid {
+  /* Inherits from pages.css */
+}
+
+.results-summary-card {
+  /* Inherits from pages.css */
+}
+
+.results-summary-label {
+  /* Inherits from pages.css */
+}
+
+.results-summary-value {
+  /* Inherits from pages.css */
+}
+
+.results-explanation-card {
+  /* Inherits from pages.css */
+}
+
+.results-explanation-text {
+  /* Inherits from pages.css */
+}
+
+.results-responses-title {
+  /* Inherits from pages.css */
+}
+
+.results-responses-grid {
+  /* Inherits from pages.css */
+}
+
+.results-response-card {
+  /* Inherits from pages.css */
+}
+
+.results-response-card.best {
+  /* Inherits from pages.css */
+}
+
+.response-card-header {
+  /* Inherits from pages.css */
+}
+
+.response-tag {
+  /* Inherits from pages.css */
+}
+
+.best-tag {
+  /* Inherits from pages.css */
+}
+
+.response-text {
+  /* Inherits from pages.css */
+}
+
+.response-model {
+  /* Inherits from pages.css */
+}
+
+.empty-state {
+  /* Inherits from pages.css */
+}
+
+.empty-state-icon {
+  /* Inherits from pages.css */
+}
+
+.empty-state-text {
+  /* Inherits from pages.css */
+}
